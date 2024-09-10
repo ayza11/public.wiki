@@ -1,1 +1,3 @@
-Welcome to the public wiki!
+Welcome to the ayza11 public wiki!
+
+* [Wishlist](Wishlist)
